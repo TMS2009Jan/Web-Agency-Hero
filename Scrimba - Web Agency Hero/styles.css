@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url('img/faded-office.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    position: absolute;
+    top: 48%;
+    left: 90px;
+    transform: translateY(-50%);
+    max-width: 620px;
+}
+
+.name {
+    margin: 0;
+    position: relative;
+    top: -18px;
+    color: #0f172a;
+    font-size: clamp(3rem, 5vw, 6rem);
+    line-height: 0.9;
+    letter-spacing: -0.07em;
+    font-weight: 800;
+}
+
+.tagline {
+    margin: 18px 0 0;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0;
+    color: #1f2937;
+    font-size: clamp(1.8rem, 2vw, 3rem);
+    line-height: 1.1;
+    font-weight: 500;
+    letter-spacing: -0.05em;
+    max-width: 540px;
+}
+
+.tagline span {
+    display: block;
+}
+
+.last-line {
+    display: inline-block;
+    width: fit-content;
+    margin-bottom: 18px;
+}
+
+.last-line span {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+}
+
+.last-line span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 100%;
+    max-width: 180px;
+    height: 7px;
+    background: #1d9be7;
+}
+
+.button {
+    display: block;
+    margin-top: 30px;
+    background-color: #1ea0e8;
+    color: #ffffff;
+    border: none;
+    border-radius: 0;
+    padding: 20px 34px;
+    font-size: clamp(1.3rem, 1.6vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.button:hover {
+    background-color: #1387cb;
+}
+
+@media (max-width: 640px) {
+    .container {
+        left: 28px;
+        right: 20px;
+        max-width: 90%;
+    }
+
+    .name {
+        font-size: 3rem;
+    }
+
+    .tagline {
+        font-size: 1.8rem;
+    }
+}
